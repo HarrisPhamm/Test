@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Của Tôi</title>
+    
+    <style>
+        /* =========================================
+           CSS - ĐỊNH DẠNG GIAO DIỆN
+           ========================================= */
+        
+        /* Reset CSS cơ bản để đồng nhất trên các trình duyệt */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f7f6; /* Màu nền xám nhạt */
+            color: #333;
+        }
+
+        /* Phần Header (Đầu trang) */
+        header {
+            background-color: #2c3e50; /* Xanh đen */
+            color: #ffffff;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            color: #bdc3c7;
+        }
+
+        /* Phần Nội dung chính (Main Content) */
+        .container {
+            max-width: 800px;
+            margin: -30px auto 30px auto; /* Kéo nội dung lên đè một chút vào header */
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Đổ bóng nhẹ */
+            position: relative;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db; /* Đường kẻ dưới tiêu đề */
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Nút bấm (Button) */
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: #3498db; /* Xanh dương */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #2980b9; /* Đổi màu khi di chuột vào */
+        }
+
+        /* Phần Footer (Chân trang) */
+        footer {
+            text-align: center;
+            padding: 1.5rem 0;
+            background-color: #2c3e50;
+            color: #ffffff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================
+         HTML - CẤU TRÚC NỘI DUNG
+         ========================================= -->
+
+    <header>
+        <h1>Xin chào thế giới!</h1>
+        <p>Chào mừng bạn đến với trang web đầu tiên của tôi</p>
+    </header>
+
+    <div class="container">
+        <main>
+            <section>
+                <h2>Giới thiệu</h2>
+                <p>Đây là một giao diện trang web cơ bản được xây dựng hoàn toàn bằng <strong>HTML</strong> và <strong>CSS</strong>. Giao diện này rất phù hợp để bạn bắt đầu làm một trang cá nhân (portfolio) hoặc một blog nhỏ để chia sẻ kiến thức, sở thích của bản thân.</p>
+            </section>
+
+            <section>
+                <h2>Công nghệ sử dụng</h2>
+                <p>Trang web này được tạo thành từ hai ngôn ngữ cốt lõi của nền tảng Web:</p>
+                <ul>
+                    <li><strong>HTML5:</strong> Đóng vai trò làm bộ xương, định hình cấu trúc và nội dung của trang (như tiêu đề, đoạn văn, danh sách).</li>
+                    <li><strong>CSS3:</strong> Đóng vai trò làm lớp da, trang trí màu sắc, phông chữ và bố cục giúp trang web trở nên đẹp mắt hơn.</li>
+                </ul>
+                
+                <!-- Một nút bấm ví dụ -->
+                <a href="#" class="btn">Khám phá thêm</a>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Trang Web Cơ Bản. Thiết kế bởi bạn.</p>
+    </footer>
+
+</body>
+</html>
